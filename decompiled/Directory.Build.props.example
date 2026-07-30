@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <!-- Point this at your Dalamud Hooks/<version> directory. -->
+    <DALAMUD_HOOKS>/path/to/dalamud/Hooks/15.0.3.0</DALAMUD_HOOKS>
+    <!-- The repository's compiled/ folder contains this dependency. -->
+    <PROTECTED_DATA_DLL>$(MSBuildThisFileDirectory)..$(DirectorySeparatorChar)compiled$(DirectorySeparatorChar)System.Security.Cryptography.ProtectedData.dll</PROTECTED_DATA_DLL>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Echo</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net10.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>annotations</Nullable>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>preview</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup>
+    <None Include="Echo.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Echo.Core/Echo.Core.csproj" />
+    <Reference Include="Dalamud">
+      <HintPath>$(DALAMUD_HOOKS)/Dalamud.dll</HintPath>
+    </Reference>
+    <Reference Include="Lumina">
+      <HintPath>$(DALAMUD_HOOKS)/Lumina.dll</HintPath>
+    </Reference>
+    <Reference Include="Lumina.Excel">
+      <HintPath>$(DALAMUD_HOOKS)/Lumina.Excel.dll</HintPath>
+    </Reference>
+    <ProjectReference Include="../Echo.Wire/Echo.Wire.csproj" />
+    <Reference Include="FFXIVClientStructs">
+      <HintPath>$(DALAMUD_HOOKS)/FFXIVClientStructs.dll</HintPath>
+    </Reference>
+    <Reference Include="InteropGenerator.Runtime">
+      <HintPath>$(DALAMUD_HOOKS)/InteropGenerator.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Dalamud.Bindings.ImGui">
+      <HintPath>$(DALAMUD_HOOKS)/Dalamud.Bindings.ImGui.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.ProtectedData">
+      <HintPath>$(PROTECTED_DATA_DLL)</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

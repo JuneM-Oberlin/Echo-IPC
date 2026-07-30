@@ -1,0 +1,12 @@
+.DS_Store
+.vscode/
+**/bin/
+**/obj/
+Directory.Build.props
+**/logs/
+**/*.user
+**/*.suo
+*.log
+*.json.bak
+settings.json
+dalamudConfig.json

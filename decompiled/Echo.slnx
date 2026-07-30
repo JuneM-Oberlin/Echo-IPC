@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Echo.Core/Echo.Core.csproj" />
+  <Project Path="Echo.TransparencyTests/Echo.TransparencyTests.csproj" />
+  <Project Path="Echo.Wire/Echo.Wire.csproj" />
+  <Project Path="Echo/Echo.csproj" />
+</Solution>

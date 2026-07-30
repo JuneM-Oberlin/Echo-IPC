@@ -1,0 +1,22 @@
+{
+  "Author": "EchoVaultDev",
+  "Name": "Echo",
+  "InternalName": "Echo",
+  "AssemblyVersion": "0.8.1.0",
+  "Description": "Records players you encounter and syncs them to the EchoVault community index. Browse at echovault.gg.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://echovault.gg",
+  "Tags": [
+    "players",
+    "index",
+    "social"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://echovault.gg/brand/plugin-icon.png",
+  "Punchline": "See the players you have crossed paths with.",
+  "AcceptsFeedback": true
+}
